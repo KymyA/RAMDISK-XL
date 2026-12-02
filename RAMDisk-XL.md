@@ -1,8 +1,8 @@
-# RAM-Disk XL per Commodore 64 — Manuale operativo
+﻿# RAM-Disk XL per Commodore 64 — Manuale operativo
 
-**Versione del manuale:** 1.0 (bozza)
+**Versione del manuale:** 1.1 
 **Autore del programma:** KYMYA
-**Licenza:** _da definire a cura dell’autore_
+**Licenza:** CC BY-NC 4.0
 
 ---
 
@@ -54,7 +54,7 @@ Un secondo `SYS 49152` su una ramdisk già in uso **non** cancella i file.
 
 ### Avvio da cartuccia
 
-Il file `RAMDisk-Evolved_AI.crt` è una cartuccia normale da 8 KB (a `$8000`). Per provarla in VICE: `x64sc -cartcrt RAMDisk-Evolved_AI.crt`.
+Il file `RAMDisk-XL.crt` è una cartuccia normale da 8 KB (a `$8000`). Per provarla in VICE: `x64sc -cartcrt RAMDisk-XL.crt`.
 
 All’accensione la cartuccia inizializza la macchina come farebbe il KERNAL, copia il programma in `$C000`, lo avvia e passa al BASIC: **non serve `SYS 49152`**.
 
@@ -352,13 +352,13 @@ FOR I=0 TO 3:@L I:NEXT ← carica le prime quattro voci
 Il sorgente è per l’assemblatore **ACME**. Il programma si assembla con indirizzo di partenza `$C000`; per ottenere un `.prg` caricabile con `LOAD "...",8,1` serve l’intestazione con l’indirizzo:
 
 ```
-acme -f cbm -o ramdisk.prg RAMDisk-Evolved_AI_fixed.asm
+acme -f cbm -o RAMDisk-XL.prg RAMDisk-XL.asm
 ```
 
 Per costruire la cartuccia (file `.crt` da 8 KB) serve anche lo stub `cart_stub.asm`, nella stessa cartella dello script:
 
 ```
-python3 make_cart.py RAMDisk-Evolved_AI_fixed.asm RAMDisk-Evolved_AI.crt
+python3 make_cart.py RAMDisk-XL.asm RAMDisk-XL.crt
 ```
 
 ### 10.2 Formato di una voce di directory (24 byte)
@@ -385,4 +385,4 @@ Il comando `@` si aggancia al vettore `$0308`. Dopo ogni comando il puntatore de
 
 ---
 
-_Documento redatto sulla base del sorgente e dei collaudi svolti durante lo sviluppo._
+
