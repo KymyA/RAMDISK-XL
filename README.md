@@ -11,7 +11,7 @@ Commands are issued from the BASIC prompt, preceded by the `@` character (a "wed
 
 The program resides in `$C000-$CFFF`. The data resides in the RAM located under the BASIC ROM, under the I/O area, and under the KERNAL ROM, therefore **they do not take anything away from the 38,911 bytes of BASIC**.
 
-## Technical Characteristics (v0.1)
+## Technical Characteristics (v1.1)
 | Item                | Value                                              |
 |---------------------|----------------------------------------------------|
 | Capacity            | 79 blocks of 256 bytes (20,224 bytes)              |
@@ -58,7 +58,7 @@ I comandi si danno dal prompt del BASIC, preceduti dal carattere `@` (una «wedg
 
 Il programma risiede in `$C000-$CFFF`. I dati stanno nella RAM che si trova sotto la ROM del BASIC, sotto l’area I/O e sotto la ROM del KERNAL, quindi **non sottraggono nulla ai 38911 byte del BASIC**.
 
-## Caratteristiche tecniche (v0.1)
+## Caratteristiche tecniche (v1.1)
 
 | Voce                | Valore                                             |
 |---------------------|----------------------------------------------------|
