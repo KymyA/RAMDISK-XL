@@ -21,7 +21,7 @@ The program resides in `$C000-$CFFF`. The data resides in the RAM located under 
 | Blocks 32-78        | RAM `$D000-$FEFF` (under I/O and KERNAL)           |
 | Unused              | page `$FF00-$FFFF` (contains hardware vectors)     |
 | Resident program    | `$C000-$CF2F` (tables include)                     |
-| User area (`@G`)    | `$CF30-$CFFF` (208 bytes)                          |
+| User area (`@G`)    | `$CE80-$CFFF` (384 bytes)                          |
 | Disk device         | 8 (hardcoded)                                      |
 |---------------------|----------------------------------------------------|
 
@@ -69,7 +69,7 @@ Il programma risiede in `$C000-$CFFF`. I dati stanno nella RAM che si trova sott
 | Blocchi 32-78       | RAM `$D000-$FEFF` (sotto I/O e KERNAL)             |
 | Non utilizzata      | pagina `$FF00-$FFFF` (contiene i vettori hardware) |
 | Programma residente | `$C000-$CF2F` (tabelle comprese)                   |
-| Area utente (`@G`)  | `$CF30-$CFFF` (208 byte)                           |
+| Area utente (`@G`)  | `$CE80-$CFFF` (384 byte)                           |
 | Dispositivo disco   | 8 (fisso nel codice)                               |
 
 Novità della versione 1.1
