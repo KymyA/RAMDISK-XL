@@ -25,10 +25,14 @@ The program resides in `$C000-$CFFF`. The data resides in the RAM located under 
 | Disk device         | 8 (hardcoded)                                      |
 |---------------------|----------------------------------------------------|
 
-New version ready (v0.2)
-- bugs fixed
-- user ASM increased from 208 to 384 (accessible via @G)
-- variables can now be used with commands (e.g., A=1024:B=A+999:C$="TEST":@U A,B,C$)
+What’s new in version 1.1
+- Cartridge version (RAMDisk-XL.crt): it starts by itself at power-on, and the RAM disk survives a RESET.
+- Parameters are BASIC expressions: variables, calculations and string expressions are accepted everywhere. Names keep their spaces. Decimal numbers are now separated by commas, and names without quotes are no longer accepted (see §4).
+- @G: a user area of 384 bytes for small machine-language routines.
+- @F can also be used from a BASIC program.
+- Automatic formatting on the first start, and an optional AUTOBOOT.ASM file that runs at start-up.
+- The start-up banner shows the real number of free BASIC bytes.
+- Fixes: ?SYNTAX ERROR appearing after OK; names with spaces; saving and loading BASIC programs; screens with colour memory; loading by name with @L; range checks of @A; @I reading the backup file; protection against the RESTORE key during copies.
 
 Copyright (c)2026 by KymyA
 
@@ -68,10 +72,14 @@ Il programma risiede in `$C000-$CFFF`. I dati stanno nella RAM che si trova sott
 | Area utente (`@G`)  | `$CF30-$CFFF` (208 byte)                           |
 | Dispositivo disco   | 8 (fisso nel codice)                               |
 
-Pronta nuova versione (v0.2):
-- bug corretti
-- ASM utente passato da 208 a 384 (richiamabile con @G)
-- si possono usare le variabili con i comandi (es. A=1024:B=A+999:C$="TEST":@U A,B,C$)
+Novità della versione 1.1
+- Versione su cartuccia (RAMDisk-XL.crt): si avvia automaticamente all'accensione e il RAM disk rimane integro anche dopo un RESET.
+- I parametri possono essere espressioni BASIC: variabili, calcoli ed espressioni stringa sono ammessi ovunque. I nomi mantengono gli spazi. I numeri decimali sono ora separati da virgole; i nomi non racchiusi tra virgolette non sono più accettati (si veda il §4).
+- @G: un'area utente di 384 byte destinata a brevi routine in linguaggio macchina.
+- @F può essere utilizzato anche all'interno di un programma BASIC.
+- Formattazione automatica al primo avvio; è inoltre possibile utilizzare un file opzionale, denominato AUTOBOOT.ASM, che viene eseguito all'avvio.
+- Il messaggio di avvio indica l'effettiva quantità di byte BASIC disponibili.
+- Correzioni: risolto il problema della comparsa di "?SYNTAX ERROR" dopo il messaggio "OK"; gestione dei nomi contenenti spazi; salvataggio e caricamento di programmi BASIC; supporto per schermate con memoria colore; caricamento tramite nome mediante il comando @L; controlli sull'intervallo dei parametri per @A; lettura del file di backup tramite @I; protezione contro l'interruzione tramite il tasto RESTORE durante le operazioni di copia.
 
   
 Copyright (c)2026 by KymyA
