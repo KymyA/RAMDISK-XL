@@ -2,7 +2,7 @@
 
 **Version:** 1.1
 **Program author:** KYMYA
-**License:** _to be defined by the author_
+**License:** CC BY-NC 4.0
 
 ---
 
